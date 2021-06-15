@@ -4,7 +4,7 @@
 
 Заголовок: `Forza Horizon 4 #НОМЕР-ТРЕДА-ПИСАТЬ-СЮДА ТЕГ: forza`
 
-`[b]https://github.com/diesel-pickup/forza/wiki/faq[/b]`
+`[b]https://github.com/diesel-pickup/forza/wiki[/b]`
 
 `Предыдущий — 2281488`
 
