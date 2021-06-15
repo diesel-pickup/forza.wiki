@@ -1,4 +1,4 @@
-![](https://i.blogs.es/212936/djb84ktwsaaaa_-/1024_2000.jpg)
+![](https://i.imgur.com/ppCyg7J.jpeg)
 
 **Forza Horizon 4** — гоночная игра в жанре полуаркадной гонки с открытым миром.
 
