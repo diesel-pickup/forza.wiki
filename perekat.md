@@ -2,7 +2,7 @@
 
 ***
 
-Заголовок: `Forza Horizon 4 #НОМЕР-ТРЕДА-ПИСАТЬ-СЮДА ТЕГ: forza`
+Тема: `Forza Horizon 4 #НОМЕР-ТРЕДА` Тег: `forza`
 
 `[b]https://github.com/diesel-pickup/forza/wiki[/b]`
 
