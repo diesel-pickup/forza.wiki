@@ -6,7 +6,7 @@
 
 Каждый месяц новые машинки. Сезон обновляется каждую неделю в 17:30 по МСК.
 
-Релиз пятой части в Мексике — 9 ноября 2021: [Трейлер](https://youtu.be/FYH9n37B7Yw) и [Геймплей](https://youtu.be/d_20X1YM28U)
+Релиз [пятой части](https://store.steampowered.com/app/1551360/Forza_Horizon_5) в Мексике — 9 ноября 2021: [Трейлер](https://youtu.be/FYH9n37B7Yw) и [Геймплей](https://youtu.be/d_20X1YM28U)
 
 Купить: брать ультимативную версию в Стиме за 1000 рублей по скидке
 * [Стим](https://store.steampowered.com/app/1293830/Forza_Horizon_4)
