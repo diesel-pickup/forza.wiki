@@ -17,9 +17,9 @@ https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq
 https://youtu.be/FYH9n37B7Yw
 https://youtu.be/d_20X1YM28U
 
-FAQ и ссылки — https://github.com/diesel-pickup/forza/wiki
+[b]FAQ и ссылки[/b] — https://github.com/diesel-pickup/forza/wiki
 
-Предыдущий — 2281488
+Предыдущий —
 ```
 
 ***
