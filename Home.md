@@ -4,7 +4,7 @@
 
 В игре сотни автомобилей, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер. Каждый месяц новые машинки. Сезон обновляется каждую неделю в 17:30 по МСК.
 
-Купить: [Стим (ультимативная версия в Стиме за 1000 рублей на скидках)](https://store.steampowered.com/app/1293830/Forza_Horizon_4) или [Майкрософт Стор (за доллары)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
+Купить: [Стим (ультимативная версия в Стиме за 850 рублей на скидках)](https://store.steampowered.com/app/1293830/Forza_Horizon_4) или [Майкрософт Стор (за доллары)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
 
 Релиз [пятой части](https://store.steampowered.com/app/1551360/Forza_Horizon_5) в Мексике — 9 ноября 2021: [Трейлер](https://youtu.be/FYH9n37B7Yw) и [Геймплей](https://youtu.be/d_20X1YM28U)
 
