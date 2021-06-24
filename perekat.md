@@ -17,6 +17,7 @@ https://youtu.be/FYH9n37B7Yw
 https://youtu.be/d_20X1YM28U
 
 [b]FAQ и ссылки[/b] — https://github.com/diesel-pickup/forza/wiki
+[b]Тюн и мета[/b] — https://github.com/diesel-pickup/forza/wiki/tune
 
 Предыдущий —
 ```
