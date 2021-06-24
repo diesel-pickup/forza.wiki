@@ -11,7 +11,7 @@
 ***
 
 * [**— FAQ ДЛЯ НОВИЧКОВ ПО ИГРЕ В ЦЕЛОМ**](https://docs.google.com/document/d/e/2PACX-1vTsCRsAzbI4oAO9rv84K8-fzZuapi7ji-H9wCQOS9KnnbNtSs0pk2AmMPxawZflS06F8P3ugYlbMlD4/pub)
-* [**— FAQ ПО ТЮНИНГУ МАШИН**](https://github.com/diesel-pickup/forza/wiki/tune)
+* [**— FAQ ПО ТЮНИНГУ МАШИН И МЕТА**](https://github.com/diesel-pickup/forza/wiki/tune)
 * [**— FAQ ПО ТЕХНИЧЕСКОЙ ЧАСТИ ИГРЫ**](https://github.com/diesel-pickup/forza/wiki/game)
 * [**Активное Дискорд-сообщество с FAQ-разделом**](https://discord.gg/jbBwfH4)
 
