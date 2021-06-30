@@ -9,15 +9,14 @@
 В игре сотни автомобилей, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер.
 Каждый месяц новые машинки. Сезон обновляется каждый четверг в 17:30 по МСК.
 
-Купить:
-https://store.steampowered.com/app/1293830/Forza_Horizon_4
+Купить — https://store.steampowered.com/app/1293830
+
+[b]FAQ и ссылки[/b] — https://github.com/diesel-pickup/forza/wiki
+[b]Тюн и мета[/b] — https://github.com/diesel-pickup/forza/wiki/tune
 
 Релиз пятой части в Мексике — 9 ноября 2021:
 https://youtu.be/FYH9n37B7Yw
 https://youtu.be/d_20X1YM28U
-
-[b]FAQ и ссылки[/b] — https://github.com/diesel-pickup/forza/wiki
-[b]Тюн и мета[/b] — https://github.com/diesel-pickup/forza/wiki/tune
 
 Предыдущий —
 ```
