@@ -39,4 +39,6 @@
 
 * [Кооперация с аноном в Дискорде](https://discord.com/invite/7YAQVynDsa)
 * Внутриигровой клуб анонов — **Pineapples [4ZCH]**
+* [reddit.com/r/forza](https://www.reddit.com/r/forza) и [reddit.com/r/forzahorizon](https://www.reddit.com/r/forzahorizon)
+* [YouTube разработчиков](https://www.youtube.com/user/Turn10Studios/videos)
 
