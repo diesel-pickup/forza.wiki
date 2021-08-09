@@ -4,9 +4,9 @@
 
 В игре 752 автомобиля, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер. Сезон обновляется каждый четверг в 17:30 по МСК.
 
-Купить: [Стим (ультимативная версия в Стиме за 850 рублей на скидках)](https://store.steampowered.com/app/1293830/Forza_Horizon_4) или [Майкрософт Стор (за доллары)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
+Купить: [Стим (ультимативная версия за 850 рублей на скидках)](https://store.steampowered.com/app/1293830/Forza_Horizon_4) или [Майкрософт Стор (за доллары)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
 
-Релиз [пятой части](https://store.steampowered.com/app/1551360/Forza_Horizon_5) в Мексике — 9 ноября 2021: [Трейлер](https://youtu.be/FYH9n37B7Yw) • [Геймплей](https://youtu.be/d_20X1YM28U) • [Announce FAQ](https://support.forzamotorsport.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ) • [Карта](https://i.imgur.com/H2coo69.jpeg)
+Релиз пятой части в Мексике — 9 ноября 2021: [Steam](https://store.steampowered.com/app/1551360/Forza_Horizon_5) • [Трейлер](https://youtu.be/FYH9n37B7Yw) • [Геймплей](https://youtu.be/d_20X1YM28U) • [Announce FAQ](https://support.forzamotorsport.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ) • [Карта](https://i.imgur.com/H2coo69.jpeg)
 
 ***
 
@@ -44,4 +44,5 @@
 * Внутриигровой клуб анонов — **Pineapples [4ZCH]**
 * [reddit.com/r/forza](https://www.reddit.com/r/forza) и [reddit.com/r/forzahorizon](https://www.reddit.com/r/forzahorizon)
 * [YouTube разработчиков](https://www.youtube.com/user/Turn10Studios/videos)
+* [Плейлист с музыкой на Яндексе](https://music.yandex.ru/users/music-blog/playlists/2538)
 
