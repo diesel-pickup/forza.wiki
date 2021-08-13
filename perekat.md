@@ -15,9 +15,7 @@
 [b]FAQ и ссылки[/b] — https://github.com/diesel-pickup/forza/wiki
 [b]Тюн и мета[/b] — https://github.com/diesel-pickup/forza/wiki/tune
 
-Релиз пятой части в Мексике — 9 ноября 2021:
-https://youtu.be/FYH9n37B7Yw
-https://youtu.be/d_20X1YM28U
+Релиз пятой части в Мексике — 9 ноября 2021, подробности в FAQ выше
 
 Предыдущий —
 ```
