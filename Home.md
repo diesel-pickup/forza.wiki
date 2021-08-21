@@ -16,7 +16,7 @@
 
 > [**FAQ ПО ТЕХНИЧЕСКОЙ ЧАСТИ и внутриигровым моментам**](https://github.com/diesel-pickup/forza/wiki/game)
 
-> [**Активное Дискорд-сообщество с FAQ-разделом**](https://discord.gg/jbBwfH4)
+> [**Активное Дискорд-сообщество со своим FAQ-разделом**](https://discord.gg/jbBwfH4)
 
 ***
 
