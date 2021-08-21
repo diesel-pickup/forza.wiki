@@ -14,7 +14,7 @@
 
 > [**FAQ ПО ТЮНИНГУ МАШИН + МЕТА**](https://github.com/diesel-pickup/forza/wiki/tune)
 
-> [**FAQ ПО ТЕХНИЧЕСКОЙ ЧАСТИ ИГРЫ**](https://github.com/diesel-pickup/forza/wiki/game)
+> [**FAQ ПО ТЕХНИЧЕСКОЙ ЧАСТИ и внутриигровым моментам**](https://github.com/diesel-pickup/forza/wiki/game)
 
 > [**Активное Дискорд-сообщество с FAQ-разделом**](https://discord.gg/jbBwfH4)
 
