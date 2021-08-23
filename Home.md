@@ -25,8 +25,7 @@
 * [Список всех автомобилей, которые в ветках талантов открывают другие машины + деньги](https://www.reddit.com/r/forza/comments/9py9b2/car_skill_point_unlocks_other_cars_money)
 * [Тот же список, что и выше, но таблицей](https://docs.google.com/spreadsheets/d/1l232oW9tvOxXmYNb610_JhECBWCD5HtXeK8k9Juo_tw/edit#gid=1624295229)
 * [История обновлений, и какие машины в каждом обновлении добавили](https://forza.fandom.com/wiki/Forza_Horizon_4/Festival_Playlist)
-* [Какие техники вождения можно выполнять](https://steamcommunity.com/sharedfiles/filedetails/?id=2423159914)
-* [Видео с демонстрацией всех техник вождения](https://youtu.be/emGySa9deVw)
+* [Какие техники вождения можно выполнять](https://steamcommunity.com/sharedfiles/filedetails/?id=2423159914) + [Видео с их демонстрацией](https://youtu.be/emGySa9deVw)
 * [Список двигателей для конверсии в гараже](https://forums.forzamotorsport.net/turn10_postst132673_FH4-Engine-Swap-List-and-other-engine-details.aspx)
 * [Список машин, которые выдаются за прохождение серии](https://docs.google.com/spreadsheets/d/1XuCCPaqE-f348BL5QPstwozMCBsTuAy3Tscusm6PGxE/edit#gid=0)
 * [Список автомобилей Forza Edition и их бонусов](https://www.reddit.com/r/forza/comments/9ktucm/a_list_of_all_the_forza_edition_cars_in_with/)
@@ -42,8 +41,7 @@
 
 ***
 
-* [Кооперация с аноном в Дискорде](https://discord.com/invite/7YAQVynDsa)
-* Внутриигровой клуб анонов — **Pineapples [4ZCH]**
+* [Кооперация с аноном в Дискорде](https://discord.com/invite/7YAQVynDsa), клуб — **Pineapples [4ZCH]**
 * [reddit.com/r/forza](https://www.reddit.com/r/forza) • [reddit.com/r/forzahorizon](https://www.reddit.com/r/forzahorizon)
 * [YouTube разработчиков](https://www.youtube.com/user/Turn10Studios/videos)
 * [Плейлист с музыкой на Яндексе](https://music.yandex.ru/users/music-blog/playlists/2538)
