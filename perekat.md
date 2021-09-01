@@ -1,8 +1,4 @@
-![](https://64.media.tumblr.com/77e5f3852003873b0cf4dbeb958eeef9/tumblr_npu7xwD2JN1t63sglo1_540.gif)
-
-***
-
-**ТЕМА:** `Forza Horizon 4 #номер-треда (не писать тег в этом поле)`
+**ТЕМА:** `Forza Horizon 4 #номер-треда`
 **ТЕГ:** `forza`
 
 ```
@@ -27,3 +23,7 @@
 JUN 15TH, 2021 — https://pastebin.com/UWMUZ30U
 
 MAY 18TH, 2021 — https://pastebin.com/Wyi1b7zB
+
+
+***
+![](https://64.media.tumblr.com/77e5f3852003873b0cf4dbeb958eeef9/tumblr_npu7xwD2JN1t63sglo1_540.gif)
