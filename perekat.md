@@ -1,24 +1,23 @@
-**ТЕМА:** `Forza Horizon 4 #номер-треда`
+**ТЕМА:** `Forza Horizon #номер-треда`
 **ТЕГ:** `forza`
 
 ```
-[b]Forza Horizon 4[/b] — [s]полу[/s]аркадная гонка с открытым миром. Аноны катают в клубе [b]Pineapples [4ZCH][/b].
-В игре 752 автомобиля, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер.
+Серия [b]Forza Horizon[/b] — [s]полу[/s]аркадные гонки с открытым миром. Аноны катают в клубе [b]Pineapples [4ZCH][/b].
+В игре сотни авто, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер.
 Сезон обновляется каждый четверг в 17:30 по МСК. В треде также рады игрокам в старые части и Motorsport.
 
-Купить — https://store.steampowered.com/app/1293830
+[b]Купить 5 часть[/b] — https://store.steampowered.com/app/1551360
 
-[b]FAQ и ссылки[/b] — https://github.com/diesel-pickup/forza/wiki
-[b]Тюн и мета[/b] — https://github.com/diesel-pickup/forza/wiki/tune
-
-Релиз пятой части — 9 ноября 2021, подробности в FAQ выше
+[b]Купить 4 часть[/b] — https://store.steampowered.com/app/1293830
+FAQ и ссылки для 4 — https://github.com/diesel-pickup/forza/wiki
+Тюн и мета для 4 — https://github.com/diesel-pickup/forza/wiki/tune
 
 Предыдущий —
 ```
 
 ***
 
-Архивные шапки:
+Архивные шапки для 4:
 
 JUN 15TH, 2021 — https://pastebin.com/UWMUZ30U
 
