@@ -10,7 +10,6 @@
 
 [b]Купить 4 часть[/b] — https://store.steampowered.com/app/1293830
 FAQ и ссылки для 4 — https://github.com/diesel-pickup/forza/wiki
-Тюн и мета для 4 — https://github.com/diesel-pickup/forza/wiki/tune
 
 Предыдущий —
 ```
