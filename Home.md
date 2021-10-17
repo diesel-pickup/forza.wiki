@@ -1,10 +1,10 @@
-![](https://i.imgur.com/ppCyg7J.jpeg)
+![](https://static.wikia.nocookie.net/logopedia/images/f/f8/Forza_Horizon_4_logo.svg/revision/latest/scale-to-width-down/512?cb=20191202151349)
 
 **Forza Horizon 4** — полуаркадная гонка с открытым миром. [Сайт игровой серии.](https://forzamotorsport.net)
 
 В игре 752 автомобиля, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер. Сезон обновляется каждый четверг в 17:30 по МСК. Цикл игры окончен, новых машин не предвидится.
 
-Купить: [Steam (ultimate за 850 рублей на скидках)](https://store.steampowered.com/app/1293830) или [Майкрософт Стор (60-100$)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
+Купить: [Steam (ultimate 850 рублей на скидках)](https://store.steampowered.com/app/1293830) или [Майкрософт Стор (60-100$)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
 
 Релиз пятой части — 9 ноября 2021: [Steam](https://store.steampowered.com/app/1551360) • [Announce FAQ](https://support.forzamotorsport.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ) • [Карта](https://imgur.com/a/wMpwqIj)
 
