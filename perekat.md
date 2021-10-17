@@ -1,5 +1,3 @@
-![](https://static.wikia.nocookie.net/logopedia/images/f/f8/Forza_Horizon_4_logo.svg/revision/latest/scale-to-width-down/512?cb=20191202151349)
-
 **ТЕМА:** `Forza Horizon #номер-треда`
 **ТЕГ:** `forza`
 
