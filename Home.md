@@ -6,7 +6,7 @@
 
 Купить: [Steam (ultimate 850 рублей на скидках)](https://store.steampowered.com/app/1293830) или [Майкрософт Стор (60-100$)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
 
-Релиз пятой части — 9 ноября 2021: [Steam](https://store.steampowered.com/app/1551360) • [Announce FAQ](https://support.forzamotorsport.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ) • [Карта](https://imgur.com/a/wMpwqIj)
+Релиз пятой части — 9 ноября 2021: [Steam](https://store.steampowered.com/app/1551360) и [Announce FAQ](https://support.forzamotorsport.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ)
 
 ***
 
