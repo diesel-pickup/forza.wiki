@@ -4,7 +4,7 @@
 
 В игре 752 автомобиля, смена времен года и погодных условий, простор для аутизма и соревновательный мультиплеер. Сезон обновляется каждый четверг в 17:30 по МСК. Цикл игры окончен, нового контента не будет.
 
-Купить: [Steam (ultimate 850 рублей на скидках)](https://store.steampowered.com/app/1293830) или [Microsoft Store (60-100$)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
+Купить: [Steam (ultimate 660 рублей на скидках)](https://store.steampowered.com/app/1293830) или [Microsoft Store (60-100$)](https://www.microsoft.com/ru-ru/p/forza-horizon-4/9pnqkhfld2wq)
 
 ***
 
